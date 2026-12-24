@@ -70,16 +70,17 @@ OPEN THE PAGE
 |---|---|---|
 | 1 | Star ng Pasko | Aiza Seguerra, Juris, Yeng Constantino, Carol Banawa |
 | 2 | Da Best ang Pasko ng Pilipino | ABS-CBN Music All Star |
-| 3 | Ngayong Pasko Magniningning ang Pilipino | Gary Valenciano and Toni Gonzaga |
-| 4 | Thank You for the Love | ABS-CBN All Stars |
-| 5 | Magkasama Tayo sa Kwento ng Pasko | Sarah Geronimo, Bamboo, Lea Salonga and friends |
-| 6 | Lumiliwanag ang Mundo sa Kwento ng Pasko | All-Star Cast |
-| 7 | Thank You, Ang Babait Ninyo | Lyca, Darren, Juan Karlos, Darlene |
-| 8 | Isang Pamilya Tayo Ngayong Pasko | Lea Salonga, Sarah Geronimo, Bamboo, Sharon Cuneta and friends |
-| 9 | Pasko ang Pinakamagandang Kwento | Mika Salamanca, Brent Manalo, ABS-CBN All Star |
-| 10 | Sa Araw ng Pasko | All-Star Cast |
-| 11 | Paskuhan Medley | APO Hiking Society and friends |
-| 12 | Noche Buena | Marco Sison |
+| 3 | Pasko sa Pinas | Yeng Constantino |
+| 4 | Ngayong Pasko Magniningning ang Pilipino | Gary Valenciano and Toni Gonzaga |
+| 5 | Thank You for the Love | ABS-CBN All Stars |
+| 6 | Magkasama Tayo sa Kwento ng Pasko | Sarah Geronimo, Bamboo, Lea Salonga and friends |
+| 7 | Lumiliwanag ang Mundo sa Kwento ng Pasko | All-Star Cast |
+| 8 | Thank You, Ang Babait Ninyo | Lyca, Darren, Juan Karlos, Darlene |
+| 9 | Isang Pamilya Tayo Ngayong Pasko | Lea Salonga, Sarah Geronimo, Bamboo, Sharon Cuneta and friends |
+| 10 | Pasko ang Pinakamagandang Kwento | Mika Salamanca, Brent Manalo, ABS-CBN All Star |
+| 11 | Sa Araw ng Pasko | All-Star Cast |
+| 12 | Paskuhan Medley | APO Hiking Society and friends |
+| 13 | Noche Buena | Marco Sison |
 
 ---
 
@@ -156,6 +157,10 @@ Songs and videos belong to their artists, composers and publishers. This page on
 ---
 
 ## 🏷️ Version History
+
+### v1.2.0 — Yeng!
+
+- Added Pasko sa Pinas by Yeng Constantino, for thirteen songs.
 
 ### v1.1.0 — Bigger favourites
 
