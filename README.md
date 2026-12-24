@@ -161,6 +161,10 @@ Songs and videos belong to their artists, composers and publishers. This page on
 
 ## 🏷️ Version History
 
+### v3.2.0 — Soft glow
+
+- Soft red glows behind the page and plain green cards.
+
 ### v3.1.0 — More sparkle
 
 - Richer Christmas scene (capiz-style parols, belen, church, string lights, poinsettias) and more gradients.

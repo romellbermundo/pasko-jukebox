@@ -43,16 +43,17 @@ footer p{margin:0 0 14px;color:var(--muted);font:italic .95rem/1.6 'Playfair Dis
 @media (prefers-reduced-motion:reduce){.glow{animation:none!important}}
 .glow{animation:glow 4s ease-in-out infinite}
 @keyframes glow{50%{opacity:.55}}
-body{background:linear-gradient(175deg,#a51d2e 0,#7a1220 30%,#4d0c1c 65%,#0d3a29 100%) fixed}
+body{background:radial-gradient(ellipse at 85% 8%,#b3243a 0,transparent 42%),radial-gradient(ellipse at 12% 65%,#96182b 0,transparent 48%),#5e0d1a;background-attachment:fixed}
 .icon{background:linear-gradient(145deg,#2fa868,#0f4a2e)}
 h1 span{background:linear-gradient(90deg,#fff3bd,#f3c85f,#e0a23a);-webkit-background-clip:text;background-clip:text;color:transparent}
-.deck{background:linear-gradient(#8b1625,#76111f)}
+.deck{background:radial-gradient(ellipse at 85% 8%,#b3243a 0,transparent 42%),radial-gradient(ellipse at 12% 65%,#96182b 0,transparent 48%),#5e0d1a;background-attachment:fixed}
 .screen{border:2px solid var(--gold);box-shadow:0 0 24px #f3c85f30,0 15px 38px #0007}
-button{background:linear-gradient(160deg,#1d7049,#0f4530)}
+button{background:#14533a}
 #play{background:linear-gradient(160deg,#fff0b0,#f3c85f 45%,#d69a30)}
 #cover{background:#062018}
-li button{background:linear-gradient(120deg,#1a6844,#12482f 60%,#0e3a28)}
-li button[aria-current="true"]{background:linear-gradient(120deg,#2a9a62,#176b46)}
+li button{background:#14533a}
+li button:hover{background:#196346}
+li button[aria-current="true"]{background:#1f7a52}
 #share{background:none}
 footer{border-image:linear-gradient(90deg,transparent,#f3c85f,transparent) 1}
 </style>
