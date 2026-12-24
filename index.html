@@ -2,37 +2,67 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <meta name="referrer" content="strict-origin-when-cross-origin">
 <title>Pasko Jukebox</title>
 <style>
-body{margin:0;background:radial-gradient(circle at 50% 0,#1d2f6f,#0b1030 60%) fixed;color:#fff8e7;font:16px/1.4 system-ui,sans-serif}
-main{max-width:640px;margin:auto;padding:20px 16px 40px;text-align:center}
-h1{margin:0;font-size:2rem;color:#ffd34d}
-.parol{font-size:3rem;color:#ffd34d;display:inline-block;animation:spin 12s linear infinite}
-@keyframes spin{to{transform:rotate(360deg)}}
-@media (prefers-reduced-motion:reduce){.parol{animation:none}}
-.screen{aspect-ratio:16/9;background:#000;border:3px solid #ffd34d;border-radius:16px;overflow:hidden;margin:16px 0}
+:root{--night:#0c1430;--cream:#f7efdc;--gold:#e9c46a;--red:#a4243b;--pine:#1f4d3a}
+*{box-sizing:border-box}
+body{margin:0;min-height:100vh;background:var(--night) linear-gradient(#070d24,#14224a) fixed;color:var(--cream);font:16px/1.45 system-ui,sans-serif;text-align:center}
+main{max-width:620px;margin:auto;padding:0 16px calc(28px + env(safe-area-inset-bottom))}
+.scene{display:block;width:100%;max-width:420px;margin:0 auto}
+.glow{animation:glow 4s ease-in-out infinite}
+@keyframes glow{50%{opacity:.55}}
+h1{margin:6px 0 0;font:700 clamp(2rem,9vw,2.6rem)/1.1 Georgia,serif;color:var(--gold)}
+.sub{margin:6px 0 14px;opacity:.8}
+.lights{display:flex;justify-content:space-between;padding:10px 4px 0}
+.lights i{width:7px;height:10px;border-radius:50%;background:var(--gold);box-shadow:0 0 8px currentColor;color:var(--gold)}
+.lights i:nth-child(3n+1){background:#d9506a;color:#d9506a}
+.lights i:nth-child(3n+2){background:#5fae85;color:#5fae85}
+.deck{margin:0 -16px;padding:8px 16px;background:#0d1736f2}
+@media (min-height:720px){.deck{position:sticky;top:0;z-index:2}}
+.screen{aspect-ratio:16/9;background:#000;border:1px solid #e9c46a80;border-radius:14px;overflow:hidden}
 .screen iframe,#player{width:100%;height:100%}
-button{font:inherit;cursor:pointer;border:0;border-radius:999px;padding:10px 18px;margin:4px;background:#c8102e;color:#fff}
-#status{min-height:1.4em;color:#ffd34d}
-ol{list-style:none;padding:0;text-align:left}
-li button{width:100%;margin:4px 0;border-radius:12px;background:#ffffff14;text-align:left}
-li button[aria-current="true"]{background:#ffd34d;color:#0b1030;font-weight:700}
-small{opacity:.75;display:block}
+.controls{display:grid;grid-template-columns:1fr 1.4fr 1fr 1fr;gap:8px;margin-top:10px}
+button{font:inherit;color:var(--cream);cursor:pointer;border:1px solid #f7efdc33;border-radius:999px;min-height:48px;padding:8px 6px;background:#ffffff0d}
+button:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
+#play{background:var(--red);border-color:var(--red);font-weight:700}
+#status{min-height:1.45em;margin:8px 0 0;font-size:.9rem;color:var(--gold)}
+ol{list-style:none;margin:8px 0 0;padding:0;text-align:left;counter-reset:s}
+li{counter-increment:s}
+li button{display:block;position:relative;width:100%;margin:8px 0;padding:10px 14px 10px 48px;border-radius:14px;text-align:left}
+li button::before{content:counter(s);position:absolute;left:16px;top:50%;translate:0 -50%;color:var(--gold);font-family:Georgia,serif}
+li button[aria-current="true"]{background:var(--pine);border-color:var(--gold)}
+li button[aria-current="true"]::before{content:"★"}
+small{display:block;opacity:.7}
+footer{margin-top:28px;font:italic .95rem/1.6 Georgia,serif;opacity:.75}
+@media (prefers-reduced-motion:reduce){.glow{animation:none}}
 </style>
 </head>
 <body>
 <main>
-<div class="parol" aria-hidden="true">✴</div>
+<div class="lights" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+<svg class="scene" viewBox="0 0 400 190" role="img" aria-label="A parol star shining over the manger">
+<g fill="#f7efdc" opacity=".7"><circle cx="40" cy="40" r="1.5"/><circle cx="95" cy="80" r="1"/><circle cx="130" cy="25" r="1.2"/><circle cx="285" cy="35" r="1"/><circle cx="330" cy="85" r="1.5"/><circle cx="368" cy="30" r="1.2"/></g>
+<g class="glow"><circle cx="200" cy="55" r="44" fill="#e9c46a" opacity=".14"/></g>
+<path fill="#e9c46a" d="M200 17L209 43L236 43L214 59L223 85L200 69L177 85L186 59L164 43L191 43Z"/>
+<circle cx="200" cy="54" r="34" fill="none" stroke="#e9c46a" stroke-width="1.5"/>
+<path stroke="#e9c46a" stroke-width="1.5" opacity=".6" d="M188 88L180 112M200 90V114M212 88L220 112"/>
+<path fill="none" stroke="#c9a45c" stroke-width="3" d="M140 172V132L200 108L260 132V172"/>
+<ellipse cx="200" cy="155" rx="17" ry="7" fill="#f7efdc"/>
+<circle cx="188" cy="152" r="5" fill="#f7efdc"/>
+<path stroke="#c9a45c" stroke-width="3" d="M180 160H220M187 160L181 174M213 160L219 174"/>
+<g fill="#c9a45c"><circle cx="167" cy="141" r="7"/><path d="M154 173Q156 148 169 149Q180 153 182 173Z"/><circle cx="234" cy="136" r="7"/><path d="M220 173Q222 143 235 144Q247 148 249 173Z"/></g>
+</svg>
 <h1>Pasko Jukebox</h1>
-<p>Happy Filipino Christmas songs, one after another.</p>
+<p class="sub">Filipino Christmas songs, one after another.</p>
+<div class="deck">
 <div class="screen"><div id="player"></div></div>
-<div>
-<button id="prev">⏮ Back</button><button id="play">▶ Play</button><button id="next">Next ⏭</button><button id="shuffle">🔀 Shuffle</button>
-</div>
+<div class="controls"><button id="prev">Back</button><button id="play">Play</button><button id="next">Next</button><button id="shuffle">Shuffle</button></div>
 <p id="status" role="status">Loading player…</p>
+</div>
 <ol id="list"></ol>
+<footer>“For unto us a child is born, unto us a son is given.”<br>Isaiah 9:6 · Maligayang Pasko</footer>
 </main>
 <script>
 const songs=[
@@ -78,8 +108,8 @@ function onYouTubeIframeAPIReady(){
       onReady:()=>{ready=true;$("status").textContent="Press Play to start.";},
       onStateChange:e=>{
         if(e.data===YT.PlayerState.ENDED)go(pos+1);
-        if(e.data===YT.PlayerState.PLAYING){fails=0;mark();$("play").textContent="⏸ Pause";}
-        if(e.data===YT.PlayerState.PAUSED)$("play").textContent="▶ Play";
+        if(e.data===YT.PlayerState.PLAYING){fails=0;mark();$("play").textContent="Pause";}
+        if(e.data===YT.PlayerState.PAUSED)$("play").textContent="Play";
       },
       onError:()=>{
         if(++fails<songs.length)go(pos+1);

@@ -60,7 +60,8 @@ OPEN THE PAGE
 - **🔀 Shuffle:** mix the order and start fresh.
 - **👆 Tap a title:** jump straight to any song.
 - **⚠ Skip on error:** a video that can't be embedded is passed over.
-- **🏮 Spinning parol-style star:** it stays still if your device asks for reduced motion.
+- **🌟 Christmas night design:** a parol star over the manger, string lights and a verse from Isaiah 9:6.
+- **📱 Made for phones:** large buttons, and on tall screens the video stays in view while you browse.
 
 ---
 
@@ -158,6 +159,10 @@ Songs and videos belong to their artists, composers and publishers. This page on
 ---
 
 ## 🏷️ Version History
+
+### v2.0.0 — Silent night, happy songs
+
+- New mobile-friendly Christmas design with a small nativity scene.
 
 ### v1.3.0 — Liwanag
 
