@@ -161,9 +161,13 @@ Songs and videos belong to their artists, composers and publishers. This page on
 
 ## 🏷️ Version History
 
+### v3.4.0 — Deep maroon
+
+- Darker maroon background and quieter song cards.
+
 ### v3.3.0 — Rosy cards
 
-- Light red song cards. Green is kept for the buttons.
+- Song cards a shade above the background. Green is kept for the buttons.
 
 ### v3.2.0 — Soft glow
 
