@@ -32,7 +32,7 @@
 
 ## 📖 About
 
-**Pasko Jukebox** is a small web page for a cheerful Filipino Christmas. Press Play once and the songs keep going. The mix leans happy and leaves out the slow, wistful ones.
+**Pasko Jukebox** is a small web page for a cheerful Filipino Christmas. Press Play once and the songs keep going. The mix favours big, feel-good favourites.
 
 ---
 
@@ -69,14 +69,17 @@ OPEN THE PAGE
 | # | Song | Artist |
 |---|---|---|
 | 1 | Star ng Pasko | Aiza Seguerra, Juris, Yeng Constantino, Carol Banawa |
-| 2 | Thank You, Ang Babait Ninyo | Lyca, Darren, Juan Karlos, Darlene |
-| 3 | Da Best ang Pasko ng Pilipino | ABS-CBN Music All Star |
-| 4 | Kumukutikutitap | Ryan Cayabyab |
-| 5 | Himig ng Pasko | APO Hiking Society |
-| 6 | Paskuhan Medley | APO Hiking Society and friends |
-| 7 | Noche Buena | Marco Sison |
-| 8 | Sa Araw ng Pasko | All-Star Cast |
-| 9 | Christmas in Our Hearts | Jose Mari Chan and Liza Chan |
+| 2 | Da Best ang Pasko ng Pilipino | ABS-CBN Music All Star |
+| 3 | Ngayong Pasko Magniningning ang Pilipino | Gary Valenciano and Toni Gonzaga |
+| 4 | Thank You for the Love | ABS-CBN All Stars |
+| 5 | Magkasama Tayo sa Kwento ng Pasko | Sarah Geronimo, Bamboo, Lea Salonga and friends |
+| 6 | Lumiliwanag ang Mundo sa Kwento ng Pasko | All-Star Cast |
+| 7 | Thank You, Ang Babait Ninyo | Lyca, Darren, Juan Karlos, Darlene |
+| 8 | Isang Pamilya Tayo Ngayong Pasko | Lea Salonga, Sarah Geronimo, Bamboo, Sharon Cuneta and friends |
+| 9 | Pasko ang Pinakamagandang Kwento | Mika Salamanca, Brent Manalo, ABS-CBN All Star |
+| 10 | Sa Araw ng Pasko | All-Star Cast |
+| 11 | Paskuhan Medley | APO Hiking Society and friends |
+| 12 | Noche Buena | Marco Sison |
 
 ---
 
@@ -153,6 +156,11 @@ Songs and videos belong to their artists, composers and publishers. This page on
 ---
 
 ## 🏷️ Version History
+
+### v1.1.0 — Bigger favourites
+
+- Removed Kumukutikutitap, Himig ng Pasko and Christmas in Our Hearts.
+- Added six songs, for twelve in total.
 
 ### v1.0.0 — Pasko na!
 
