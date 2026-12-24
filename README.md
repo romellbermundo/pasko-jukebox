@@ -60,7 +60,8 @@ OPEN THE PAGE
 - **🔀 Shuffle:** mix the order and start fresh.
 - **👆 Tap a title:** jump straight to any song.
 - **⚠ Skip on error:** a video that can't be embedded is passed over.
-- **🌟 Christmas night design:** a parol star over the manger, string lights and a verse from Isaiah 9:6.
+- **🌟 Winter design:** inspired by Harmonia Hymns, with a church banner, gentle snow, a small nativity and Isaiah 9:6.
+- **🔗 Share with your friends:** one tap to share or copy the link.
 - **📱 Made for phones:** large buttons, and on tall screens the video stays in view while you browse.
 
 ---
@@ -112,7 +113,7 @@ Then open [http://localhost:8000](http://localhost:8000). Double-clicking `index
 
 ## 🔬 Under the Hood
 
-Everything lives in `index.html`: HTML, CSS and plain JavaScript.
+The code lives in `index.html`: HTML, CSS and plain JavaScript. The banner is `banner.webp`.
 
 | Piece | Job |
 |---|---|
@@ -159,6 +160,10 @@ Songs and videos belong to their artists, composers and publishers. This page on
 ---
 
 ## 🏷️ Version History
+
+### v2.1.0 — A little Harmonia
+
+- New winter look inspired by Harmonia Hymns, with a share button.
 
 ### v2.0.0 — Silent night, happy songs
 

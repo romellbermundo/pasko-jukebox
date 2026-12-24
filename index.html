@@ -5,44 +5,62 @@
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <meta name="referrer" content="strict-origin-when-cross-origin">
 <title>Pasko Jukebox</title>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;600;700&family=Playfair+Display:wght@600&display=swap" rel="stylesheet">
 <style>
-:root{--night:#0c1430;--cream:#f7efdc;--gold:#e9c46a;--red:#a4243b;--pine:#1f4d3a}
+:root{--navy:#0c1930;--ink:#edf3ff;--gold:#f3c879;--muted:#b4c6dc;--line:#405574;--card:#233957}
 *{box-sizing:border-box}
-body{margin:0;min-height:100vh;background:var(--night) linear-gradient(#070d24,#14224a) fixed;color:var(--cream);font:16px/1.45 system-ui,sans-serif;text-align:center}
-main{max-width:620px;margin:auto;padding:0 16px calc(28px + env(safe-area-inset-bottom))}
-.scene{display:block;width:100%;max-width:420px;margin:0 auto}
+body{margin:0;min-height:100vh;background:var(--navy) radial-gradient(ellipse at 85% 10%,#1d3358,transparent 55%) fixed;color:var(--ink);font:16px/1.45 'DM Sans',system-ui,sans-serif}
+main{position:relative;z-index:1;max-width:680px;margin:auto;padding:0 18px calc(28px + env(safe-area-inset-bottom))}
+header{display:flex;align-items:center;gap:10px;padding:18px 0;margin-bottom:12px;border-bottom:1px solid var(--line)}
+.icon{display:grid;place-items:center;width:38px;height:38px;border:1px solid var(--gold);border-radius:11px;background:var(--card);font-size:1.2rem}
+h1{margin:0;font-size:1.35rem;letter-spacing:-.04em}
+h1 span{color:var(--gold)}
+.screen{position:relative;aspect-ratio:16/10;background:#000;border:1px solid var(--line);border-radius:14px;overflow:hidden;box-shadow:0 15px 38px #0006}
+.screen iframe,#player{width:100%;height:100%}
+#cover{position:absolute;inset:0;width:100%;border:0;border-radius:0;padding:0;text-align:left;background:url(banner.webp) 25% center/cover}
+#cover[hidden]{display:none}
+#cover span{position:absolute;left:0;right:0;bottom:0;padding:44px 17px 14px;background:linear-gradient(transparent,#08132aee);font:600 1.3rem/1.25 'Playfair Display',Georgia,serif}
+#cover small{font:.85rem/1.4 'DM Sans',system-ui,sans-serif;color:var(--ink);opacity:.9}
+.deck{margin:0 -18px;padding:0 18px 8px;background:#0c1930f5}
+@media (min-height:720px){.deck{position:sticky;top:0;z-index:2;padding-top:8px}}
+.controls{display:grid;grid-template-columns:1fr 1.4fr 1fr 1fr;gap:8px;margin-top:10px}
+button{font:inherit;color:var(--ink);cursor:pointer;border:1px solid var(--line);border-radius:999px;min-height:46px;padding:8px 4px;background:var(--card)}
+button:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
+#play{background:var(--gold);border-color:var(--gold);color:var(--navy);font-weight:700}
+#status{min-height:1.45em;margin:8px 0 0;font-size:.88rem;color:var(--muted);text-align:center}
+ol{list-style:none;margin:6px 0 0;padding:0}
+li button{display:flex;align-items:center;gap:14px;width:100%;margin:10px 0;padding:12px 14px;border-radius:16px;text-align:left;box-shadow:0 4px 12px #0003}
+.num{min-width:1.5em;color:var(--gold);font-family:'Playfair Display',Georgia,serif}
+.what{flex:1}
+small{display:block;color:var(--muted)}
+.note{display:grid;place-items:center;flex-shrink:0;width:34px;height:34px;border-radius:50%;background:#ffffff12;color:var(--gold)}
+li button[aria-current="true"]{border-color:var(--gold);background:#2d466b}
+li button[aria-current="true"] .note{background:var(--gold);color:var(--navy)}
+footer{margin-top:30px;padding-top:20px;border-top:1px solid var(--line);text-align:center}
+.scene{display:block;width:120px;margin:0 auto 8px}
+footer p{margin:0 0 14px;color:var(--muted);font:italic .95rem/1.6 'Playfair Display',Georgia,serif}
+#share{border:0;border-bottom:1px solid var(--gold);border-radius:0;background:none;color:var(--gold);min-height:44px;padding:4px 0}
+.snow{position:fixed;inset:0;z-index:3;overflow:hidden;pointer-events:none}
+.snow i{position:absolute;top:-5%;font-style:normal;color:#fff;opacity:.45;animation:fall linear infinite}
+@keyframes fall{to{translate:24px 110vh}}
+@media (prefers-reduced-motion:reduce){.snow{display:none}.glow{animation:none}}
 .glow{animation:glow 4s ease-in-out infinite}
 @keyframes glow{50%{opacity:.55}}
-h1{margin:6px 0 0;font:700 clamp(2rem,9vw,2.6rem)/1.1 Georgia,serif;color:var(--gold)}
-.sub{margin:6px 0 14px;opacity:.8}
-.lights{display:flex;justify-content:space-between;padding:10px 4px 0}
-.lights i{width:7px;height:10px;border-radius:50%;background:var(--gold);box-shadow:0 0 8px currentColor;color:var(--gold)}
-.lights i:nth-child(3n+1){background:#d9506a;color:#d9506a}
-.lights i:nth-child(3n+2){background:#5fae85;color:#5fae85}
-.deck{margin:0 -16px;padding:8px 16px;background:#0d1736f2}
-@media (min-height:720px){.deck{position:sticky;top:0;z-index:2}}
-.screen{aspect-ratio:16/9;background:#000;border:1px solid #e9c46a80;border-radius:14px;overflow:hidden}
-.screen iframe,#player{width:100%;height:100%}
-.controls{display:grid;grid-template-columns:1fr 1.4fr 1fr 1fr;gap:8px;margin-top:10px}
-button{font:inherit;color:var(--cream);cursor:pointer;border:1px solid #f7efdc33;border-radius:999px;min-height:48px;padding:8px 6px;background:#ffffff0d}
-button:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
-#play{background:var(--red);border-color:var(--red);font-weight:700}
-#status{min-height:1.45em;margin:8px 0 0;font-size:.9rem;color:var(--gold)}
-ol{list-style:none;margin:8px 0 0;padding:0;text-align:left;counter-reset:s}
-li{counter-increment:s}
-li button{display:block;position:relative;width:100%;margin:8px 0;padding:10px 14px 10px 48px;border-radius:14px;text-align:left}
-li button::before{content:counter(s);position:absolute;left:16px;top:50%;translate:0 -50%;color:var(--gold);font-family:Georgia,serif}
-li button[aria-current="true"]{background:var(--pine);border-color:var(--gold)}
-li button[aria-current="true"]::before{content:"★"}
-small{display:block;opacity:.7}
-footer{margin-top:28px;font:italic .95rem/1.6 Georgia,serif;opacity:.75}
-@media (prefers-reduced-motion:reduce){.glow{animation:none}}
 </style>
 </head>
 <body>
+<div class="snow" aria-hidden="true"><i style="left:13%;font-size:9px;animation-duration:13s;animation-delay:-0s">❄</i><i style="left:60%;font-size:12px;animation-duration:14s;animation-delay:-7s">❄</i><i style="left:7%;font-size:15px;animation-duration:15s;animation-delay:-14s">❄</i><i style="left:54%;font-size:18px;animation-duration:16s;animation-delay:-2s">❄</i><i style="left:1%;font-size:9px;animation-duration:17s;animation-delay:-9s">❄</i><i style="left:48%;font-size:12px;animation-duration:18s;animation-delay:-16s">❄</i><i style="left:95%;font-size:15px;animation-duration:19s;animation-delay:-4s">❄</i><i style="left:42%;font-size:18px;animation-duration:13s;animation-delay:-11s">❄</i><i style="left:89%;font-size:9px;animation-duration:14s;animation-delay:-18s">❄</i><i style="left:36%;font-size:12px;animation-duration:15s;animation-delay:-6s">❄</i><i style="left:83%;font-size:15px;animation-duration:16s;animation-delay:-13s">❄</i><i style="left:30%;font-size:18px;animation-duration:17s;animation-delay:-1s">❄</i></div>
 <main>
-<div class="lights" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
-<svg class="scene" viewBox="0 0 400 190" role="img" aria-label="A parol star shining over the manger">
+<header><span class="icon" aria-hidden="true">♫</span><h1>pasko <span>jukebox.</span></h1></header>
+<div class="deck">
+<div class="screen"><div id="player"></div>
+<button id="cover"><span>Our Christmas playlist<br><small>Filipino Christmas songs, one after another.</small></span></button></div>
+<div class="controls"><button id="prev">Back</button><button id="play">Play</button><button id="next">Next</button><button id="shuffle">Shuffle</button></div>
+<p id="status" role="status">Loading player…</p>
+</div>
+<ol id="list"></ol>
+<footer>
+<svg class="scene" viewBox="120 8 160 170" role="img" aria-label="A parol star shining over the manger">
 <g fill="#f7efdc" opacity=".7"><circle cx="40" cy="40" r="1.5"/><circle cx="95" cy="80" r="1"/><circle cx="130" cy="25" r="1.2"/><circle cx="285" cy="35" r="1"/><circle cx="330" cy="85" r="1.5"/><circle cx="368" cy="30" r="1.2"/></g>
 <g class="glow"><circle cx="200" cy="55" r="44" fill="#e9c46a" opacity=".14"/></g>
 <path fill="#e9c46a" d="M200 17L209 43L236 43L214 59L223 85L200 69L177 85L186 59L164 43L191 43Z"/>
@@ -54,15 +72,9 @@ footer{margin-top:28px;font:italic .95rem/1.6 Georgia,serif;opacity:.75}
 <path stroke="#c9a45c" stroke-width="3" d="M180 160H220M187 160L181 174M213 160L219 174"/>
 <g fill="#c9a45c"><circle cx="167" cy="141" r="7"/><path d="M154 173Q156 148 169 149Q180 153 182 173Z"/><circle cx="234" cy="136" r="7"/><path d="M220 173Q222 143 235 144Q247 148 249 173Z"/></g>
 </svg>
-<h1>Pasko Jukebox</h1>
-<p class="sub">Filipino Christmas songs, one after another.</p>
-<div class="deck">
-<div class="screen"><div id="player"></div></div>
-<div class="controls"><button id="prev">Back</button><button id="play">Play</button><button id="next">Next</button><button id="shuffle">Shuffle</button></div>
-<p id="status" role="status">Loading player…</p>
-</div>
-<ol id="list"></ol>
-<footer>“For unto us a child is born, unto us a son is given.”<br>Isaiah 9:6 · Maligayang Pasko</footer>
+<p>“For unto us a child is born, unto us a son is given.”<br>Isaiah 9:6 · Maligayang Pasko</p>
+<button id="share">Share with your friends</button>
+</footer>
 </main>
 <script>
 const songs=[
@@ -85,12 +97,14 @@ let order=songs.map((_,i)=>i),pos=0,player,ready=false,fails=0;
 const $=id=>document.getElementById(id);
 songs.forEach(([,title,artist],i)=>{
   const li=document.createElement("li"),b=document.createElement("button");
-  b.textContent=title;
-  const s=document.createElement("small");s.textContent=artist;b.append(s);
+  const el=(tag,cls,text)=>{const n=document.createElement(tag);n.className=cls;n.textContent=text;return n;};
+  const what=el("span","what",title);what.append(el("small","",artist));
+  b.append(el("span","num",i+1),what,el("span","note","♫"));
   b.onclick=()=>go(order.indexOf(i));
   li.append(b);$("list").append(li);
 });
 function mark(){
+  $("cover").hidden=true;
   [...$("list").querySelectorAll("button")].forEach((b,i)=>b.setAttribute("aria-current",i===order[pos]));
   $("status").textContent="Now playing: "+songs[order[pos]][1];
 }
@@ -121,6 +135,18 @@ function onYouTubeIframeAPIReady(){
 $("play").onclick=()=>{
   if(!ready)return;
   player.getPlayerState()===YT.PlayerState.PLAYING?player.pauseVideo():player.playVideo();
+};
+$("cover").onclick=()=>{
+  if(!ready)return;
+  $("cover").hidden=true;
+  player.playVideo();
+};
+$("share").onclick=async()=>{
+  const url="https://romellbermundo.github.io/pasko-jukebox/";
+  try{
+    if(navigator.share)await navigator.share({title:"Pasko Jukebox",url});
+    else{await navigator.clipboard.writeText(url);$("share").textContent="Link copied!";}
+  }catch(e){if(e.name!=="AbortError")$("share").textContent=url;}
 };
 $("next").onclick=()=>go(pos+1);
 $("prev").onclick=()=>go(pos-1);
