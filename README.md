@@ -81,6 +81,7 @@ OPEN THE PAGE
 | 11 | Sa Araw ng Pasko | All-Star Cast |
 | 12 | Paskuhan Medley | APO Hiking Society and friends |
 | 13 | Noche Buena | Marco Sison |
+| 14 | Ikaw ang Liwanag at Ligaya | ABS-CBN All Stars |
 
 ---
 
@@ -157,6 +158,10 @@ Songs and videos belong to their artists, composers and publishers. This page on
 ---
 
 ## 🏷️ Version History
+
+### v1.3.0 — Liwanag
+
+- Added Ikaw ang Liwanag at Ligaya, for fourteen songs.
 
 ### v1.2.0 — Yeng!
 
