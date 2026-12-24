@@ -60,7 +60,7 @@ OPEN THE PAGE
 - **🔀 Shuffle:** mix the order and start fresh.
 - **👆 Tap a title:** jump straight to any song.
 - **⚠ Skip on error:** a video that can't be embedded is passed over.
-- **🌟 Winter design:** inspired by Harmonia Hymns, with a church banner, gentle snow, a small nativity and Isaiah 9:6.
+- **🌟 Paskong Pinoy design:** red, green and gold, with parols, palm trees, a belen under a nipa roof and Isaiah 9:6.
 - **🔗 Share with your friends:** one tap to share or copy the link.
 - **📱 Made for phones:** large buttons, and on tall screens the video stays in view while you browse.
 
@@ -113,7 +113,7 @@ Then open [http://localhost:8000](http://localhost:8000). Double-clicking `index
 
 ## 🔬 Under the Hood
 
-The code lives in `index.html`: HTML, CSS and plain JavaScript. The banner is `banner.webp`.
+The code lives in `index.html`: HTML, CSS and plain JavaScript.
 
 | Piece | Job |
 |---|---|
@@ -160,6 +160,10 @@ Songs and videos belong to their artists, composers and publishers. This page on
 ---
 
 ## 🏷️ Version History
+
+### v3.0.0 — Paskong Pinoy
+
+- Red, green and gold theme with a tropical Christmas scene. No more snow.
 
 ### v2.1.0 — A little Harmonia
 

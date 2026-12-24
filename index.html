@@ -7,9 +7,9 @@
 <title>Pasko Jukebox</title>
 <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;600;700&family=Playfair+Display:wght@600&display=swap" rel="stylesheet">
 <style>
-:root{--navy:#0c1930;--ink:#edf3ff;--gold:#f3c879;--muted:#b4c6dc;--line:#405574;--card:#233957}
+:root{--bg:#7a1220;--ink:#fff6e3;--gold:#f3c85f;--muted:#dcd3b8;--line:#f3c85f55;--card:#14533a}
 *{box-sizing:border-box}
-body{margin:0;min-height:100vh;background:var(--navy) radial-gradient(ellipse at 85% 10%,#1d3358,transparent 55%) fixed;color:var(--ink);font:16px/1.45 'DM Sans',system-ui,sans-serif}
+body{margin:0;min-height:100vh;background:var(--bg) radial-gradient(ellipse at 50% 0,#a51d2e,transparent 65%) fixed;color:var(--ink);font:16px/1.45 'DM Sans',system-ui,sans-serif}
 main{position:relative;z-index:1;max-width:680px;margin:auto;padding:0 18px calc(28px + env(safe-area-inset-bottom))}
 header{display:flex;align-items:center;gap:10px;padding:18px 0;margin-bottom:12px;border-bottom:1px solid var(--line)}
 .icon{display:grid;place-items:center;width:38px;height:38px;border:1px solid var(--gold);border-radius:11px;background:var(--card);font-size:1.2rem}
@@ -17,16 +17,17 @@ h1{margin:0;font-size:1.35rem;letter-spacing:-.04em}
 h1 span{color:var(--gold)}
 .screen{position:relative;aspect-ratio:16/10;background:#000;border:1px solid var(--line);border-radius:14px;overflow:hidden;box-shadow:0 15px 38px #0006}
 .screen iframe,#player{width:100%;height:100%}
-#cover{position:absolute;inset:0;width:100%;border:0;border-radius:0;padding:0;text-align:left;background:url(banner.webp) 25% center/cover}
+#cover{position:absolute;inset:0;width:100%;border:0;border-radius:0;padding:0;text-align:left;background:#0b3527}
+#cover svg{display:block;width:100%;height:100%}
 #cover[hidden]{display:none}
-#cover span{position:absolute;left:0;right:0;bottom:0;padding:44px 17px 14px;background:linear-gradient(transparent,#08132aee);font:600 1.3rem/1.25 'Playfair Display',Georgia,serif}
+#cover span{position:absolute;left:0;right:0;bottom:0;padding:44px 17px 14px;background:linear-gradient(transparent,#04180fee);font:600 1.3rem/1.25 'Playfair Display',Georgia,serif}
 #cover small{font:.85rem/1.4 'DM Sans',system-ui,sans-serif;color:var(--ink);opacity:.9}
-.deck{margin:0 -18px;padding:0 18px 8px;background:#0c1930f5}
+.deck{margin:0 -18px;padding:0 18px 8px;background:#7a1220f7}
 @media (min-height:720px){.deck{position:sticky;top:0;z-index:2;padding-top:8px}}
 .controls{display:grid;grid-template-columns:1fr 1.4fr 1fr 1fr;gap:8px;margin-top:10px}
 button{font:inherit;color:var(--ink);cursor:pointer;border:1px solid var(--line);border-radius:999px;min-height:46px;padding:8px 4px;background:var(--card)}
 button:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
-#play{background:var(--gold);border-color:var(--gold);color:var(--navy);font-weight:700}
+#play{background:var(--gold);border-color:var(--gold);color:var(--bg);font-weight:700}
 #status{min-height:1.45em;margin:8px 0 0;font-size:.88rem;color:var(--muted);text-align:center}
 ol{list-style:none;margin:6px 0 0;padding:0}
 li button{display:flex;align-items:center;gap:14px;width:100%;margin:10px 0;padding:12px 14px;border-radius:16px;text-align:left;box-shadow:0 4px 12px #0003}
@@ -34,44 +35,27 @@ li button{display:flex;align-items:center;gap:14px;width:100%;margin:10px 0;padd
 .what{flex:1}
 small{display:block;color:var(--muted)}
 .note{display:grid;place-items:center;flex-shrink:0;width:34px;height:34px;border-radius:50%;background:#ffffff12;color:var(--gold)}
-li button[aria-current="true"]{border-color:var(--gold);background:#2d466b}
-li button[aria-current="true"] .note{background:var(--gold);color:var(--navy)}
+li button[aria-current="true"]{border-color:var(--gold);background:#1c7a52}
+li button[aria-current="true"] .note{background:var(--gold);color:var(--bg)}
 footer{margin-top:30px;padding-top:20px;border-top:1px solid var(--line);text-align:center}
-.scene{display:block;width:120px;margin:0 auto 8px}
 footer p{margin:0 0 14px;color:var(--muted);font:italic .95rem/1.6 'Playfair Display',Georgia,serif}
 #share{border:0;border-bottom:1px solid var(--gold);border-radius:0;background:none;color:var(--gold);min-height:44px;padding:4px 0}
-.snow{position:fixed;inset:0;z-index:3;overflow:hidden;pointer-events:none}
-.snow i{position:absolute;top:-5%;font-style:normal;color:#fff;opacity:.45;animation:fall linear infinite}
-@keyframes fall{to{translate:24px 110vh}}
-@media (prefers-reduced-motion:reduce){.snow{display:none}.glow{animation:none}}
+@media (prefers-reduced-motion:reduce){.glow{animation:none!important}}
 .glow{animation:glow 4s ease-in-out infinite}
 @keyframes glow{50%{opacity:.55}}
 </style>
 </head>
 <body>
-<div class="snow" aria-hidden="true"><i style="left:13%;font-size:9px;animation-duration:13s;animation-delay:-0s">❄</i><i style="left:60%;font-size:12px;animation-duration:14s;animation-delay:-7s">❄</i><i style="left:7%;font-size:15px;animation-duration:15s;animation-delay:-14s">❄</i><i style="left:54%;font-size:18px;animation-duration:16s;animation-delay:-2s">❄</i><i style="left:1%;font-size:9px;animation-duration:17s;animation-delay:-9s">❄</i><i style="left:48%;font-size:12px;animation-duration:18s;animation-delay:-16s">❄</i><i style="left:95%;font-size:15px;animation-duration:19s;animation-delay:-4s">❄</i><i style="left:42%;font-size:18px;animation-duration:13s;animation-delay:-11s">❄</i><i style="left:89%;font-size:9px;animation-duration:14s;animation-delay:-18s">❄</i><i style="left:36%;font-size:12px;animation-duration:15s;animation-delay:-6s">❄</i><i style="left:83%;font-size:15px;animation-duration:16s;animation-delay:-13s">❄</i><i style="left:30%;font-size:18px;animation-duration:17s;animation-delay:-1s">❄</i></div>
 <main>
 <header><span class="icon" aria-hidden="true">♫</span><h1>pasko <span>jukebox.</span></h1></header>
 <div class="deck">
 <div class="screen"><div id="player"></div>
-<button id="cover"><span>Our Christmas playlist<br><small>Filipino Christmas songs, one after another.</small></span></button></div>
+<button id="cover"><svg viewBox="0 0 320 200" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><rect width="320" height="200" fill="#0b3527"/><g transform="translate(30 100) scale(1 1)"><path fill="#06231a" d="M-10 100Q-6 50 -3 0H4Q2 50 2 100Z"/><g fill="#1f7a4d"><path d="M0 0Q-22 -18 -44 6Q-13.2 -7.2 0 4Z"/><path d="M0 0Q-14 -28 -30 -30Q-8.4 -11.200000000000001 0 4Z"/><path d="M0 0Q4 -30 20 -34Q2.4 -12.0 0 4Z"/><path d="M0 0Q24 -20 42 2Q14.399999999999999 -8.0 0 4Z"/><path d="M0 0Q22 -4 30 22Q13.2 -1.6 0 4Z"/></g></g><g transform="translate(290 100) scale(-1 1)"><path fill="#06231a" d="M-10 100Q-6 50 -3 0H4Q2 50 2 100Z"/><g fill="#1f7a4d"><path d="M0 0Q-22 -18 -44 6Q-13.2 -7.2 0 4Z"/><path d="M0 0Q-14 -28 -30 -30Q-8.4 -11.200000000000001 0 4Z"/><path d="M0 0Q4 -30 20 -34Q2.4 -12.0 0 4Z"/><path d="M0 0Q24 -20 42 2Q14.399999999999999 -8.0 0 4Z"/><path d="M0 0Q22 -4 30 22Q13.2 -1.6 0 4Z"/></g></g><path stroke="#f3c85f" stroke-width="1" d="M52 0V25"/><circle cx="52" cy="42" r="25.5" fill="#e23b4e" opacity=".18"/><polygon fill="#e23b4e" points="52.0,25.0 56.2,36.2 68.2,36.7 58.8,44.2 62.0,55.8 52.0,49.1 42.0,55.8 45.2,44.2 35.8,36.7 47.8,36.2"/><circle cx="52" cy="42" r="12.24" fill="none" stroke="#f3c85f" stroke-width="1.5"/><circle cx="52" cy="42" r="3.4000000000000004" fill="#fff6e3"/><path stroke="#e23b4e" stroke-width="3" fill="none" d="M41.8 54.75q-4 8.5 -1 17"/><path stroke="#e23b4e" stroke-width="3" fill="none" d="M62.2 54.75q4 8.5 1 17"/><path stroke="#f3c85f" stroke-width="1" d="M108 0V18"/><circle cx="108" cy="30" r="18.0" fill="#f3c85f" opacity=".18"/><polygon fill="#f3c85f" points="108.0,18.0 111.0,25.9 119.4,26.3 112.8,31.6 115.1,39.7 108.0,35.0 100.9,39.7 103.2,31.6 96.6,26.3 105.0,25.9"/><circle cx="108" cy="30" r="8.64" fill="none" stroke="#f3c85f" stroke-width="1.5"/><circle cx="108" cy="30" r="2.4000000000000004" fill="#fff6e3"/><path stroke="#f3c85f" stroke-width="3" fill="none" d="M100.8 39.0q-4 6.0 -1 12"/><path stroke="#f3c85f" stroke-width="3" fill="none" d="M115.2 39.0q4 6.0 1 12"/><path stroke="#f3c85f" stroke-width="1" d="M212 0V18"/><circle cx="212" cy="30" r="18.0" fill="#35b06f" opacity=".18"/><polygon fill="#35b06f" points="212.0,18.0 215.0,25.9 223.4,26.3 216.8,31.6 219.1,39.7 212.0,35.0 204.9,39.7 207.2,31.6 200.6,26.3 209.0,25.9"/><circle cx="212" cy="30" r="8.64" fill="none" stroke="#f3c85f" stroke-width="1.5"/><circle cx="212" cy="30" r="2.4000000000000004" fill="#fff6e3"/><path stroke="#35b06f" stroke-width="3" fill="none" d="M204.8 39.0q-4 6.0 -1 12"/><path stroke="#35b06f" stroke-width="3" fill="none" d="M219.2 39.0q4 6.0 1 12"/><path stroke="#f3c85f" stroke-width="1" d="M268 0V25"/><circle cx="268" cy="42" r="25.5" fill="#e23b4e" opacity=".18"/><polygon fill="#e23b4e" points="268.0,25.0 272.2,36.2 284.2,36.7 274.8,44.2 278.0,55.8 268.0,49.1 258.0,55.8 261.2,44.2 251.8,36.7 263.8,36.2"/><circle cx="268" cy="42" r="12.24" fill="none" stroke="#f3c85f" stroke-width="1.5"/><circle cx="268" cy="42" r="3.4000000000000004" fill="#fff6e3"/><path stroke="#e23b4e" stroke-width="3" fill="none" d="M257.8 54.75q-4 8.5 -1 17"/><path stroke="#e23b4e" stroke-width="3" fill="none" d="M278.2 54.75q4 8.5 1 17"/><g class="glow"><circle cx="160" cy="38" r="34" fill="#f3c85f" opacity=".2"/></g><path stroke="#f3c85f" stroke-width="1" d="M160 0V16"/><circle cx="160" cy="38" r="33.0" fill="#f3c85f" opacity=".18"/><polygon fill="#f3c85f" points="160.0,16.0 165.4,30.5 180.9,31.2 168.8,40.9 172.9,55.8 160.0,47.2 147.1,55.8 151.2,40.9 139.1,31.2 154.6,30.5"/><circle cx="160" cy="38" r="15.84" fill="none" stroke="#f3c85f" stroke-width="1.5"/><circle cx="160" cy="38" r="4.4" fill="#fff6e3"/><path stroke="#f3c85f" stroke-width="3" fill="none" d="M146.8 54.5q-4 11.0 -1 22"/><path stroke="#f3c85f" stroke-width="3" fill="none" d="M173.2 54.5q4 11.0 1 22"/><path fill="#06231a" d="M0 146Q160 132 320 146V200H0Z"/><path fill="#f3c85f" opacity=".16" d="M120 142V100L160 80L200 100V142Z"/><path fill="#b9833a" d="M104 102L160 70L216 102L208 105L160 80L112 105Z"/><path stroke="#b9833a" stroke-width="3" d="M118 101V142M202 101V142"/><g fill="#f3c85f"><circle cx="138" cy="112" r="6"/><path d="M127 142Q129 119 139 120Q149 123 151 142Z"/><circle cx="184" cy="107" r="6"/><path d="M172 142Q174 113 185 114Q195 119 196 142Z"/></g><g fill="#fff6e3"><ellipse cx="162" cy="128" rx="11" ry="4.5"/><circle cx="154" cy="125" r="3.8"/></g><path stroke="#b9833a" stroke-width="2.5" d="M149 133H175M154 133L150 142M170 133L174 142"/></svg><span>Our Christmas playlist<br><small>Filipino Christmas songs, one after another.</small></span></button></div>
 <div class="controls"><button id="prev">Back</button><button id="play">Play</button><button id="next">Next</button><button id="shuffle">Shuffle</button></div>
 <p id="status" role="status">Loading player…</p>
 </div>
 <ol id="list"></ol>
 <footer>
-<svg class="scene" viewBox="120 8 160 170" role="img" aria-label="A parol star shining over the manger">
-<g fill="#f7efdc" opacity=".7"><circle cx="40" cy="40" r="1.5"/><circle cx="95" cy="80" r="1"/><circle cx="130" cy="25" r="1.2"/><circle cx="285" cy="35" r="1"/><circle cx="330" cy="85" r="1.5"/><circle cx="368" cy="30" r="1.2"/></g>
-<g class="glow"><circle cx="200" cy="55" r="44" fill="#e9c46a" opacity=".14"/></g>
-<path fill="#e9c46a" d="M200 17L209 43L236 43L214 59L223 85L200 69L177 85L186 59L164 43L191 43Z"/>
-<circle cx="200" cy="54" r="34" fill="none" stroke="#e9c46a" stroke-width="1.5"/>
-<path stroke="#e9c46a" stroke-width="1.5" opacity=".6" d="M188 88L180 112M200 90V114M212 88L220 112"/>
-<path fill="none" stroke="#c9a45c" stroke-width="3" d="M140 172V132L200 108L260 132V172"/>
-<ellipse cx="200" cy="155" rx="17" ry="7" fill="#f7efdc"/>
-<circle cx="188" cy="152" r="5" fill="#f7efdc"/>
-<path stroke="#c9a45c" stroke-width="3" d="M180 160H220M187 160L181 174M213 160L219 174"/>
-<g fill="#c9a45c"><circle cx="167" cy="141" r="7"/><path d="M154 173Q156 148 169 149Q180 153 182 173Z"/><circle cx="234" cy="136" r="7"/><path d="M220 173Q222 143 235 144Q247 148 249 173Z"/></g>
-</svg>
 <p>“For unto us a child is born, unto us a son is given.”<br>Isaiah 9:6 · Maligayang Pasko</p>
 <button id="share">Share with your friends</button>
 </footer>
