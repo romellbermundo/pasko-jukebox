@@ -161,6 +161,10 @@ Songs and videos belong to their artists, composers and publishers. This page on
 
 ## 🏷️ Version History
 
+### v3.1.0 — More sparkle
+
+- Richer Christmas scene (capiz-style parols, belen, church, string lights, poinsettias) and more gradients.
+
 ### v3.0.0 — Paskong Pinoy
 
 - Red, green and gold theme with a tropical Christmas scene. No more snow.
