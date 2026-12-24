@@ -7,7 +7,7 @@
 <title>Pasko Jukebox</title>
 <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;600;700&family=Playfair+Display:wght@600&display=swap" rel="stylesheet">
 <style>
-:root{--bg:#25060b;--ink:#fff6e3;--gold:#f3c85f;--muted:#d3b7b4;--line:#f3c85f55;--card:#14533a}
+:root{--bg:#25060b;--ink:#fff6e3;--gold:#f3c85f;--muted:#f8e8e2;--line:#f3c85f55;--card:#14533a}
 *{box-sizing:border-box}
 body{margin:0;min-height:100vh;background:var(--bg) radial-gradient(ellipse at 50% 0,#a51d2e,transparent 65%) fixed;color:var(--ink);font:16px/1.45 'DM Sans',system-ui,sans-serif}
 main{position:relative;z-index:1;max-width:680px;margin:auto;padding:0 18px calc(28px + env(safe-area-inset-bottom))}
@@ -51,11 +51,13 @@ h1 span{background:linear-gradient(90deg,#fff3bd,#f3c85f,#e0a23a);-webkit-backgr
 button{background:#14533a}
 #play{background:linear-gradient(160deg,#fff0b0,#f3c85f 45%,#d69a30)}
 #cover{background:#062018}
-li button{background:#380c14;border-color:#6b303b}
-li button:hover{background:#451019}
-li button[aria-current="true"]{background:#52151f;border-color:var(--gold)}
+li button{background:#56161f;border-color:#94505c}
+li button:hover{background:#631b25}
+li button[aria-current="true"]{background:#73212d;border-color:var(--gold)}
 #share{background:none}
 footer{border-image:linear-gradient(90deg,transparent,#f3c85f,transparent) 1}
+.what{color:#fff;font-size:1.08rem;font-weight:600}
+.what small{font-size:.92rem;font-weight:400}
 </style>
 </head>
 <body>
