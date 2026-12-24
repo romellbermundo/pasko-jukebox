@@ -161,6 +161,10 @@ Songs and videos belong to their artists, composers and publishers. This page on
 
 ## 🏷️ Version History
 
+### v3.5.1 — Green means play
+
+- The Play button is now green.
+
 ### v3.5.0 — Easier to read
 
 - Slightly lighter cards, with bigger and brighter song and artist names.
