@@ -84,7 +84,7 @@ OPEN THE PAGE
 | 12 | Paskuhan Medley | APO Hiking Society and friends |
 | 13 | Noche Buena | Marco Sison |
 | 14 | Ikaw ang Liwanag at Ligaya | ABS-CBN All Stars |
-| 15 | Halina't Sumayaw | Bishop Art Gonzales and Anointed Worship |
+| 15 | Halina't Sumayaw | Romell's pick |
 
 ---
 
@@ -161,6 +161,10 @@ Songs and videos belong to their artists, composers and publishers. This page on
 ---
 
 ## 🏷️ Version History
+
+### v3.8.1 — The right version
+
+- Swapped the Halina't Sumayaw video.
 
 ### v3.8.0 — Sayaw!
 
