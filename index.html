@@ -113,13 +113,19 @@ function go(p){
   player.loadVideoById(songs[order[pos]][0]);
   mark();
 }
+// YouTube may switch captions on from the viewer's own settings, so unload them for each video.
+function captionsOff(){
+  try{player.unloadModule("captions");player.unloadModule("cc");}catch(e){}
+}
 function onYouTubeIframeAPIReady(){
   player=new YT.Player("player",{
     videoId:songs[0][0],
-    playerVars:{playsinline:1,rel:0},
+    playerVars:{playsinline:1,rel:0,cc_load_policy:0},
     events:{
       onReady:()=>{ready=true;$("status").textContent="Press Play to start.";},
+      onApiChange:captionsOff,
       onStateChange:e=>{
+        if(e.data===YT.PlayerState.PLAYING)captionsOff();
         if(e.data===YT.PlayerState.ENDED)go(pos+1);
         if(e.data===YT.PlayerState.PLAYING){fails=0;mark();$("play").textContent="Pause";}
         if(e.data===YT.PlayerState.PAUSED)$("play").textContent="Play";

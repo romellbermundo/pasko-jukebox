@@ -161,6 +161,10 @@ Songs and videos belong to their artists, composers and publishers. This page on
 
 ## 🏷️ Version History
 
+### v3.7.0 — Clean screen
+
+- YouTube captions are switched off in the player.
+
 ### v3.6.0 — A busy, happy night
 
 - A livelier scene: scattered parols, leaning palms, shepherds, animals and the Three Kings.
