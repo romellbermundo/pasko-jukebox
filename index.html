@@ -81,25 +81,55 @@ const songs=[
 ["eYiS-lmYPq0","Da Best ang Pasko ng Pilipino","ABS-CBN Music All Star"],
 ["5TVvja0X5tY","Pasko sa Pinas","Yeng Constantino"],
 ["tig4ikZYljE","Ngayong Pasko Magniningning ang Pilipino","Gary Valenciano and Toni Gonzaga"],
+["zutJEPvOyso","Payapang Daigdig","Ogie Alcasid","slow"],
 ["sKURzlO-nAY","Thank You for the Love","ABS-CBN All Stars"],
 ["Unc-oJfoP24","Magkasama Tayo sa Kwento ng Pasko","Sarah Geronimo, Bamboo, Lea Salonga and friends"],
 ["RoXFur8tajw","Lumiliwanag ang Mundo sa Kwento ng Pasko","All-Star Cast"],
 ["dfio7yzbLl4","Thank You, Ang Babait Ninyo","Lyca, Darren, Juan Karlos, Darlene"],
+["e4MS84JhcQ0","Oyayi","Fr. Arnel Aquino, SJ","slow"],
 ["JaCMsnibnbo","Isang Pamilya Tayo Ngayong Pasko","Lea Salonga, Sarah Geronimo, Bamboo, Sharon Cuneta and friends"],
 ["a4fafdZQPKE","Pasko ang Pinakamagandang Kwento","Mika Salamanca, Brent Manalo, ABS-CBN All Star"],
 ["J4Br-3FCaNc","Sa Araw ng Pasko","All-Star Cast"],
 ["lWslZwUql4Q","Paskuhan Medley","APO Hiking Society and friends"],
+["70qXGFIk7nU","Simbang Gabi","Ateneo Glee Club","slow"],
 ["lNFx4cnUgxA","Noche Buena","Marco Sison"],
 ["jlPlSfkxVKg","Ikaw ang Liwanag at Ligaya","ABS-CBN All Stars"],
-["zBSkpl8U0xk","Halina't Sumayaw","Romell's pick"]
+["zBSkpl8U0xk","Halina't Sumayaw","Romell's pick"],
+["l1q-mtD2WOo","Family is Love","ABS-CBN All Stars"],
+["kgpFzYS1owY","Emmanuel","Bukas Palad Music Ministry","slow"],
+["mbN8UH8FBm8","Just Love Ngayong Christmas","ABS-CBN All Stars"],
+["Bnce-d8oY_k","Family is Forever","ABS-CBN All Stars"],
+["sE2L800CqM4","Andito Tayo Para sa Isa't Isa","ABS-CBN All Stars"],
+["uD7hDkB07q4","Tayo ang Ligaya ng Isa't Isa","ABS-CBN All Stars"],
+["Z6AgXNV619o","Noong Paskong Una","Bukas Palad Music Ministry","slow"],
+["NoxD43PD_Uk","Our Stories Shine This Christmas","ABS-CBN Music All Star"],
+["XJjjhK6DntQ","Love, Joy, Hope: Sabay Tayo Ngayong Pasko","ABS-CBN All Stars"],
+["_pfg0W2p2JM","Share the Blessing","ABS-CBN All Stars"],
+["asWm3BPAeoY","Isang Puso Ngayong Pasko","GMA Kapuso stars"],
+["fB9kaJf1LhM","Ang Aking Pasko","Bukas Palad Music Ministry","slow"],
+["8jGUDHrBd3w","Love Together, Hope Together","GMA Kapuso stars"],
+["Xe_1WbyMuP4","Love is Us this Christmas","GMA Kapuso stars"],
+["WUccurQb158","Feeling Blessed Ngayong Pasko","GMA Kapuso stars"],
+["73TV7d_P4gM","Ganito ang Pasko","GMA Kapuso stars"],
+["9e3g3Shj02M","Himig ng Hangin","Bukas Palad Music Ministry","slow"],
+["gUqd3VhTM-o","Puno ng Puso ang Paskong Pinoy","GMA Kapuso stars"],
+["uX69nx6HgZU","Tuloy na Tuloy Pa Rin ang Pasko","APO Hiking Society"],
+["TrAvx40LuhA","Kampana ng Simbahan","Melodia"],
+["ycwoamZ9oJo","Christmas Bonus","Aegis"],
+["Vsi5r9SaU4c","Bituin","Bukas Palad Music Ministry","slow"],
+["7KetLu03FVE","Pasko na Naman","Tarzan & D' Kids"],
+["xINaUZKSaOU","Pasko Na!","Bukas Palad Music Ministry"],
+["kSDTTRWYvfk","Ang Pasko ay Sumapit","Bayanihan Philippine Dance Company"],
+["mgPgkV3VmWY","Ang Pasko'y Sumapit na Naman (Medley)","Paskong caroling"],
+["OdLnTMkgXXM","Gumising","Bukas Palad Music Ministry","slow"]
 ];
 let order=songs.map((_,i)=>i),pos=0,player,ready=false,fails=0;
 const $=id=>document.getElementById(id);
-songs.forEach(([,title,artist],i)=>{
+songs.forEach(([,title,artist,slow],i)=>{
   const li=document.createElement("li"),b=document.createElement("button");
   const el=(tag,cls,text)=>{const n=document.createElement(tag);n.className=cls;n.textContent=text;return n;};
   const what=el("span","what",title);what.append(el("small","",artist));
-  b.append(el("span","num",i+1),what,el("span","note","♫"));
+  b.append(el("span","num",i+1),what,el("span","note",slow?"☾":"♫"));
   b.onclick=()=>go(order.indexOf(i));
   li.append(b);$("list").append(li);
 });
@@ -156,8 +186,15 @@ $("share").onclick=async()=>{
 };
 $("next").onclick=()=>go(pos+1);
 $("prev").onclick=()=>go(pos-1);
+// Shuffle the two groups separately, so every 5th song stays a slow one.
+function mixed(list){
+  for(let i=list.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[list[i],list[j]]=[list[j],list[i]];}
+  return list;
+}
 $("shuffle").onclick=()=>{
-  for(let i=order.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[order[i],order[j]]=[order[j],order[i]];}
+  const slow=mixed(order.filter(i=>songs[i][3])),up=mixed(order.filter(i=>!songs[i][3]));
+  order=[];
+  while(up.length||slow.length)order.push(...up.splice(0,4),...slow.splice(0,1));
   go(0);
 };
 </script>

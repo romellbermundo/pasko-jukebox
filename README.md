@@ -74,17 +74,49 @@ OPEN THE PAGE
 | 2 | Da Best ang Pasko ng Pilipino | ABS-CBN Music All Star |
 | 3 | Pasko sa Pinas | Yeng Constantino |
 | 4 | Ngayong Pasko Magniningning ang Pilipino | Gary Valenciano and Toni Gonzaga |
-| 5 | Thank You for the Love | ABS-CBN All Stars |
-| 6 | Magkasama Tayo sa Kwento ng Pasko | Sarah Geronimo, Bamboo, Lea Salonga and friends |
-| 7 | Lumiliwanag ang Mundo sa Kwento ng Pasko | All-Star Cast |
-| 8 | Thank You, Ang Babait Ninyo | Lyca, Darren, Juan Karlos, Darlene |
-| 9 | Isang Pamilya Tayo Ngayong Pasko | Lea Salonga, Sarah Geronimo, Bamboo, Sharon Cuneta and friends |
-| 10 | Pasko ang Pinakamagandang Kwento | Mika Salamanca, Brent Manalo, ABS-CBN All Star |
-| 11 | Sa Araw ng Pasko | All-Star Cast |
-| 12 | Paskuhan Medley | APO Hiking Society and friends |
-| 13 | Noche Buena | Marco Sison |
-| 14 | Ikaw ang Liwanag at Ligaya | ABS-CBN All Stars |
-| 15 | Halina't Sumayaw | Romell's pick |
+| 5 | Payapang Daigdig ☾ | Ogie Alcasid |
+| 6 | Thank You for the Love | ABS-CBN All Stars |
+| 7 | Magkasama Tayo sa Kwento ng Pasko | Sarah Geronimo, Bamboo, Lea Salonga and friends |
+| 8 | Lumiliwanag ang Mundo sa Kwento ng Pasko | All-Star Cast |
+| 9 | Thank You, Ang Babait Ninyo | Lyca, Darren, Juan Karlos, Darlene |
+| 10 | Oyayi ☾ | Fr. Arnel Aquino, SJ |
+| 11 | Isang Pamilya Tayo Ngayong Pasko | Lea Salonga, Sarah Geronimo, Bamboo, Sharon Cuneta and friends |
+| 12 | Pasko ang Pinakamagandang Kwento | Mika Salamanca, Brent Manalo, ABS-CBN All Star |
+| 13 | Sa Araw ng Pasko | All-Star Cast |
+| 14 | Paskuhan Medley | APO Hiking Society and friends |
+| 15 | Simbang Gabi ☾ | Ateneo Glee Club |
+| 16 | Noche Buena | Marco Sison |
+| 17 | Ikaw ang Liwanag at Ligaya | ABS-CBN All Stars |
+| 18 | Halina't Sumayaw | Romell's pick |
+| 19 | Family is Love | ABS-CBN All Stars |
+| 20 | Emmanuel ☾ | Bukas Palad Music Ministry |
+| 21 | Just Love Ngayong Christmas | ABS-CBN All Stars |
+| 22 | Family is Forever | ABS-CBN All Stars |
+| 23 | Andito Tayo Para sa Isa't Isa | ABS-CBN All Stars |
+| 24 | Tayo ang Ligaya ng Isa't Isa | ABS-CBN All Stars |
+| 25 | Noong Paskong Una ☾ | Bukas Palad Music Ministry |
+| 26 | Our Stories Shine This Christmas | ABS-CBN Music All Star |
+| 27 | Love, Joy, Hope: Sabay Tayo Ngayong Pasko | ABS-CBN All Stars |
+| 28 | Share the Blessing | ABS-CBN All Stars |
+| 29 | Isang Puso Ngayong Pasko | GMA Kapuso stars |
+| 30 | Ang Aking Pasko ☾ | Bukas Palad Music Ministry |
+| 31 | Love Together, Hope Together | GMA Kapuso stars |
+| 32 | Love is Us this Christmas | GMA Kapuso stars |
+| 33 | Feeling Blessed Ngayong Pasko | GMA Kapuso stars |
+| 34 | Ganito ang Pasko | GMA Kapuso stars |
+| 35 | Himig ng Hangin ☾ | Bukas Palad Music Ministry |
+| 36 | Puno ng Puso ang Paskong Pinoy | GMA Kapuso stars |
+| 37 | Tuloy na Tuloy Pa Rin ang Pasko | APO Hiking Society |
+| 38 | Kampana ng Simbahan | Melodia |
+| 39 | Christmas Bonus | Aegis |
+| 40 | Bituin ☾ | Bukas Palad Music Ministry |
+| 41 | Pasko na Naman | Tarzan & D' Kids |
+| 42 | Pasko Na! | Bukas Palad Music Ministry |
+| 43 | Ang Pasko ay Sumapit | Bayanihan Philippine Dance Company |
+| 44 | Ang Pasko'y Sumapit na Naman (Medley) | Paskong caroling |
+| 45 | Gumising ☾ | Bukas Palad Music Ministry |
+
+☾ = a slower song. Every 5th song is one, also when you shuffle.
 
 ---
 
@@ -136,7 +168,7 @@ The player itself is the [YouTube IFrame Player API](https://developers.google.c
 Add a line to `songs` in `index.html`:
 
 ```js
-["VIDEO_ID", "Song title", "Artist"],
+["VIDEO_ID", "Song title", "Artist"],            // add "slow" as a 4th item for a slow song
 ```
 
 The video ID is the part after `v=` in a YouTube link.
@@ -161,6 +193,11 @@ Songs and videos belong to their artists, composers and publishers. This page on
 ---
 
 ## 🏷️ Version History
+
+### v4.0.0 — Three times the Pasko
+
+- 45 songs: 36 upbeat and 9 slower ones.
+- Every 5th song is a slower one, also after Shuffle.
 
 ### v3.8.1 — The right version
 
