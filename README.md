@@ -71,9 +71,9 @@ OPEN THE PAGE
 | # | Song | Artist |
 |---|---|---|
 | 1 | Star ng Pasko | Aiza Seguerra, Juris, Yeng Constantino, Carol Banawa |
-| 2 | Da Best ang Pasko ng Pilipino | ABS-CBN Music All Star |
-| 3 | Pasko sa Pinas | Yeng Constantino |
-| 4 | Ngayong Pasko Magniningning ang Pilipino | Gary Valenciano and Toni Gonzaga |
+| 2 | Mary's Boy Child | Jose Mari Chan |
+| 3 | Paskong Walang Pera | APO Hiking Society |
+| 4 | Mano Po Ninong | Tarzan & Baby Jane |
 | 5 | Payapang Daigdig ☾ | Ogie Alcasid |
 | 6 | Thank You for the Love | ABS-CBN All Stars |
 | 7 | Magkasama Tayo sa Kwento ng Pasko | Sarah Geronimo, Bamboo, Lea Salonga and friends |
@@ -103,9 +103,9 @@ OPEN THE PAGE
 | 31 | Love Together, Hope Together | GMA Kapuso stars |
 | 32 | Love is Us this Christmas | GMA Kapuso stars |
 | 33 | Feeling Blessed Ngayong Pasko | GMA Kapuso stars |
-| 34 | Ganito ang Pasko | GMA Kapuso stars |
+| 34 | Sa Paskong Darating | Celeste Legaspi |
 | 35 | Himig ng Hangin ☾ | Bukas Palad Music Ministry |
-| 36 | Puno ng Puso ang Paskong Pinoy | GMA Kapuso stars |
+| 36 | A Christmas Praise | Bukas Palad Music Ministry |
 | 37 | Tuloy na Tuloy Pa Rin ang Pasko | APO Hiking Society |
 | 38 | Kampana ng Simbahan | Melodia |
 | 39 | Christmas Bonus | Aegis |
@@ -193,6 +193,10 @@ Songs and videos belong to their artists, composers and publishers. This page on
 ---
 
 ## 🏷️ Version History
+
+### v4.1.0 — Fresh lyrics
+
+- Swapped out five songs built on the "Paskong Pilipino" theme. Still 45, with every 5th one slower.
 
 ### v4.0.0 — Three times the Pasko
 
