@@ -72,8 +72,8 @@ OPEN THE PAGE
 |---|---|---|
 | 1 | Star ng Pasko | Aiza Seguerra, Juris, Yeng Constantino, Carol Banawa |
 | 2 | Mary's Boy Child | Jose Mari Chan |
-| 3 | Paskong Walang Pera | APO Hiking Society |
-| 4 | Mano Po Ninong | Tarzan & Baby Jane |
+| 3 | Pasko na Naman (O Kay Tulin ng Araw) | Janet Basco |
+| 4 | Pasko ng Madla | Mabuhay Singers |
 | 5 | Payapang Daigdig ☾ | Ogie Alcasid |
 | 6 | Thank You for the Love | ABS-CBN All Stars |
 | 7 | Magkasama Tayo sa Kwento ng Pasko | Sarah Geronimo, Bamboo, Lea Salonga and friends |
@@ -103,14 +103,14 @@ OPEN THE PAGE
 | 31 | Love Together, Hope Together | GMA Kapuso stars |
 | 32 | Love is Us this Christmas | GMA Kapuso stars |
 | 33 | Feeling Blessed Ngayong Pasko | GMA Kapuso stars |
-| 34 | Sa Paskong Darating | Celeste Legaspi |
+| 34 | Sabik na Sabik sa Pagdating ng Pasko | Mabuhay Singers |
 | 35 | Himig ng Hangin ☾ | Bukas Palad Music Ministry |
 | 36 | A Christmas Praise | Bukas Palad Music Ministry |
 | 37 | Tuloy na Tuloy Pa Rin ang Pasko | APO Hiking Society |
 | 38 | Kampana ng Simbahan | Melodia |
-| 39 | Christmas Bonus | Aegis |
+| 39 | Namamasko (Sa May Bahay) | Traditional carol |
 | 40 | Bituin ☾ | Bukas Palad Music Ministry |
-| 41 | Pasko na Naman | Tarzan & D' Kids |
+| 41 | Pamaskong Anyaya | Bukas Palad Music Ministry |
 | 42 | Pasko Na! | Bukas Palad Music Ministry |
 | 43 | Ang Pasko ay Sumapit | Bayanihan Philippine Dance Company |
 | 44 | Ang Pasko'y Sumapit na Naman (Medley) | Paskong caroling |
@@ -193,6 +193,10 @@ Songs and videos belong to their artists, composers and publishers. This page on
 ---
 
 ## 🏷️ Version History
+
+### v4.2.0 — Back to the carols
+
+- Swapped five of the more secular songs for traditional carols and a hymn.
 
 ### v4.1.0 — Fresh lyrics
 
