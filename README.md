@@ -194,6 +194,10 @@ Songs and videos belong to their artists, composers and publishers. This page on
 
 ## 🏷️ Version History
 
+### v5.1.0 — More flair
+
+- Light rays from the big parol, fiesta lights, fireworks and a shooting star.
+
 ### v5.0.0 — New cover art
 
 - A dusk scene with a giant parol over the belen, in place of the old drawing.
