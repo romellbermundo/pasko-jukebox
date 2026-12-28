@@ -194,6 +194,10 @@ Songs and videos belong to their artists, composers and publishers. This page on
 
 ## 🏷️ Version History
 
+### v5.0.0 — New cover art
+
+- A dusk scene with a giant parol over the belen, in place of the old drawing.
+
 ### v4.2.0 — Back to the carols
 
 - Swapped five of the more secular songs for traditional carols and a hymn.
