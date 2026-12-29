@@ -6,7 +6,7 @@
 
 *Happy Filipino Christmas songs, one after another.*
 
-[🌐 Open Pasko Jukebox](https://romellbermundo.github.io/pasko-jukebox/) · [📦 Source Code](https://github.com/romellbermundo/pasko-jukebox)
+[🌐 Open Pasko Jukebox](https://pasko-jukebox.pages.dev/) · [📦 Source Code](https://github.com/romellbermundo/pasko-jukebox)
 
 </div>
 

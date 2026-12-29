@@ -177,7 +177,7 @@ $("cover").onclick=()=>{
   player.playVideo();
 };
 $("share").onclick=async()=>{
-  const url="https://romellbermundo.github.io/pasko-jukebox/";
+  const url="https://pasko-jukebox.pages.dev/";
   try{
     if(navigator.share)await navigator.share({title:"Pasko Jukebox",url});
     else{await navigator.clipboard.writeText(url);$("share").textContent="Link copied!";}
