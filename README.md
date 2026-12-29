@@ -192,6 +192,35 @@ Songs and videos belong to their artists, composers and publishers. This page on
 
 ---
 
+## 🚩 Checkpoints
+
+Each link opens the project as it was at that version.
+
+| Version | What changed | Files |
+|---|---|---|
+| v1.0.0 | Add Pasko Jukebox and full README | [45e6c7a](https://github.com/romellbermundo/pasko-jukebox/tree/45e6c7a) |
+| v1.1.0 | Swap three songs and add six more | [ac03d24](https://github.com/romellbermundo/pasko-jukebox/tree/ac03d24) |
+| v1.2.0 | Add Pasko sa Pinas | [c13b465](https://github.com/romellbermundo/pasko-jukebox/tree/c13b465) |
+| v1.3.0 | Add Ikaw ang Liwanag at Ligaya | [74aed10](https://github.com/romellbermundo/pasko-jukebox/tree/74aed10) |
+| v2.0.0 | Redesign: mobile-friendly Christmas look with nativity scene | [7ad5dd1](https://github.com/romellbermundo/pasko-jukebox/tree/7ad5dd1) |
+| v2.1.0 | Restyle after Harmonia Hymns winter theme | [5a0e731](https://github.com/romellbermundo/pasko-jukebox/tree/5a0e731) |
+| v3.0.0 | Red and green Paskong Pinoy theme with parols and belen | [18c88f4](https://github.com/romellbermundo/pasko-jukebox/tree/18c88f4) |
+| v3.1.0 | Richer Christmas scene and gradients | [8f64722](https://github.com/romellbermundo/pasko-jukebox/tree/8f64722) |
+| v3.2.0 | Soft red glows and plain green cards, like the blue theme | [ce539d6](https://github.com/romellbermundo/pasko-jukebox/tree/ce539d6) |
+| v3.3.0 | Light red song cards, green only on buttons | [3f796f1](https://github.com/romellbermundo/pasko-jukebox/tree/3f796f1) |
+| v3.4.0 | Deep maroon background and quieter cards | [6140632](https://github.com/romellbermundo/pasko-jukebox/tree/6140632) |
+| v3.5.0 | Lighter cards and more readable names | [27a3215](https://github.com/romellbermundo/pasko-jukebox/tree/27a3215) |
+| v3.5.1 | Make the Play button green | [4a94224](https://github.com/romellbermundo/pasko-jukebox/tree/4a94224) |
+| v3.6.0 | Livelier nativity scene | [a602b33](https://github.com/romellbermundo/pasko-jukebox/tree/a602b33) |
+| v3.7.0 | Turn off captions in the player | [8bae10d](https://github.com/romellbermundo/pasko-jukebox/tree/8bae10d) |
+| v3.8.0 | Add Halina't Sumayaw | [fe0edcd](https://github.com/romellbermundo/pasko-jukebox/tree/fe0edcd) |
+| v3.8.1 | Use the preferred Halina't Sumayaw video | [85b479e](https://github.com/romellbermundo/pasko-jukebox/tree/85b479e) |
+| v4.0.0 | Triple the playlist to 45, with a slower song every 5th | [944e779](https://github.com/romellbermundo/pasko-jukebox/tree/944e779) |
+| v4.1.0 | Swap out the Paskong Pilipino themed songs | [45c38c1](https://github.com/romellbermundo/pasko-jukebox/tree/45c38c1) |
+| v4.2.0 | Swap secular songs for traditional carols | [205a686](https://github.com/romellbermundo/pasko-jukebox/tree/205a686) |
+| v5.0.0 | New cover art: parol over the belen at dusk | [8a93742](https://github.com/romellbermundo/pasko-jukebox/tree/8a93742) |
+| v5.1.0 | Add more flair to the cover art | [317f505](https://github.com/romellbermundo/pasko-jukebox/tree/317f505) |
+
 ## 🏷️ Version History
 
 ### v5.1.0 — More flair
