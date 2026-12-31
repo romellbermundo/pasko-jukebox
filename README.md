@@ -1,5 +1,7 @@
 # 🎄 Pasko Jukebox
 
+[![Pasko Jukebox and a Filipino parol](./.github/readme/banner.webp)](./.github/readme/banner-full.webp)
+
 <div align="center">
 
 **PRESS PLAY. PASKO NA!**
