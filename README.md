@@ -6,69 +6,107 @@
 
 **PRESS PLAY. PASKO NA!**
 
-*Happy Filipino Christmas songs, one after another.*
+*Forty-five Filipino Christmas songs, one after another.*
+
+*For the kitchen, the handaan and the long drive to Lola's.*
 
 [🌐 Open Pasko Jukebox](https://pasko-jukebox.pages.dev/) · [📦 Source Code](https://github.com/romellbermundo/pasko-jukebox)
 
 </div>
 
-> **Deployment note:** The live link works after GitHub Pages is switched on. See [Publishing](#-publishing-on-github-pages).
-
 ---
 
 ## 📑 Table of Contents
 
-- [About](#-about)
+- [About Pasko Jukebox](#-about-pasko-jukebox)
 - [How It Works](#-how-it-works)
-- [Features](#-features)
+- [Key Features](#-key-features)
 - [Song List](#-song-list)
 - [Getting Started](#-getting-started)
-- [Publishing on GitHub Pages](#-publishing-on-github-pages)
+- [Publishing](#-publishing)
+- [Project Structure](#-project-structure)
+- [Technology](#-technology)
 - [Under the Hood](#-under-the-hood)
-- [Make It Yours](#-make-it-yours)
+- [Design Philosophy](#-design-philosophy)
 - [Privacy and Limitations](#-privacy-and-limitations)
 - [Credits](#-credits)
+- [Checkpoints](#-checkpoints)
 - [Version History](#-version-history)
 
 ---
 
-## 📖 About
+## 📖 About Pasko Jukebox
 
-**Pasko Jukebox** is a small web page for a cheerful Filipino Christmas. Press Play once and the songs keep going. The mix favours big, feel-good favourites.
+**Imagine a jukebox that only knows Pasko.** No searching, no picking the next song, no silence between them. You press Play once and the celebration carries on.
+
+The playlist mixes ABS-CBN and GMA Christmas songs with traditional Filipino carols and hymns. It leans masaya, with a gentler song every fifth turn so there is room to breathe.
+
+And at the center of it all is the belen, because Jesus is the reason for the season. He is present, without shouting.
+
+It is one web page. Visitors don't install anything, create an account or sign in.
 
 ---
 
 ## 🔄 How It Works
 
 ```text
-OPEN THE PAGE
-      │
-      ▼
-  PRESS PLAY  ◄──────────┐
-      │                  │
-      ▼                  │
- SONG FINISHES           │
-      │                  │
-      ▼                  │
- NEXT SONG LOADS ────────┘
+        OPEN THE PAGE
+              │
+              ▼
+        TAP TO PLAY  ◄───────────┐
+              │                  │
+              ▼                  │
+     4 UPBEAT SONGS 🎉           │
+              │                  │
+              ▼                  │
+      1 SLOWER SONG ☾            │
+              │                  │
+              └──────────────────┘
+       after song 45, back to 1
 ```
 
 ---
 
-## ✨ Features
+## ✨ Key Features
 
-- **▶ Autoplay next:** when a song ends, the next one starts. After the last, it loops to the first.
-- **⏭ Back and Next:** move through the list.
-- **🔀 Shuffle:** mix the order and start fresh.
-- **👆 Tap a title:** jump straight to any song.
-- **⚠ Skip on error:** a video that can't be embedded is passed over.
-- **🌟 Paskong Pinoy design:** red, green and gold, with parols, palm trees, a belen under a nipa roof and Isaiah 9:6.
-- **🔗 Share with your friends:** one tap to share or copy the link.
-- **📱 Made for phones:** large buttons, and on tall screens the video stays in view while you browse.
+### ▶️ Nonstop Play
+
+When one song ends, the next begins. After the last one, the list starts over.
+
+### 🔀 Shuffle That Keeps the Rhythm
+
+Shuffle mixes the upbeat and slower songs separately, so every fifth song is still a slower one.
+
+### 👆 Your Choice, Anytime
+
+Use **Back** and **Next**, or tap any title to jump straight to it.
+
+### ⚠️ Skips Broken Videos
+
+A video that can't play is passed over, so the music doesn't stop there.
+
+### 🌟 A Filipino Christmas Night
+
+A giant parol over a belen in a bahay kubo, palm trees, fiesta lights and fireworks. No snow here.
+
+### 📱 Made for Phones
+
+Large buttons and a compact layout. On tall screens the video stays in view while you browse.
+
+### 🔗 Share the Saya
+
+One tap shares the link or copies it.
 
 ---
 
 ## 🎵 Song List
+
+**45 songs:** 36 upbeat and 9 slower ones, marked ☾.
+
+<details>
+<summary><b>Show the full playlist</b></summary>
+
+<br>
 
 | # | Song | Artist |
 |---|---|---|
@@ -118,13 +156,19 @@ OPEN THE PAGE
 | 44 | Ang Pasko'y Sumapit na Naman (Medley) | Paskong caroling |
 | 45 | Gumising ☾ | Bukas Palad Music Ministry |
 
-☾ = a slower song. Every 5th song is one, also when you shuffle.
+</details>
 
 ---
 
 ## 🚀 Getting Started
 
-No install, build step or account is needed. To run it on your computer (with Python 3):
+### Option A — Use the live website
+
+Visit **[Pasko Jukebox](https://pasko-jukebox.pages.dev/)** and tap **Tap to play**.
+
+### Option B — Run locally
+
+With Python 3 installed:
 
 ```bash
 git clone https://github.com/romellbermundo/pasko-jukebox.git
@@ -132,54 +176,92 @@ cd pasko-jukebox
 python3 -m http.server 8000
 ```
 
-Then open [http://localhost:8000](http://localhost:8000). Double-clicking `index.html` may not play the videos, because YouTube expects a web address.
+Open [http://localhost:8000](http://localhost:8000). Double-clicking `index.html` may not play the videos, because YouTube expects a web address.
 
 ---
 
-## 🌐 Publishing on GitHub Pages
+## 🌐 Publishing
 
-1. Make the repository **Public** (needed for Pages on the free GitHub plan).
-2. Open **Settings → Pages**.
-3. Under **Source**, choose **Deploy from a branch**.
-4. Pick **main** and **/ (root)**, then **Save**.
-5. Wait a few minutes, then open the live link.
+The site is hosted on **Cloudflare Pages**. There is nothing to build.
+
+1. In Cloudflare, create a **Pages** project and choose **Connect to Git**.
+2. Select the `pasko-jukebox` repository and the **main** branch.
+3. Leave the build command empty and use `/` as the output directory.
+4. Select **Save and Deploy**.
+
+With Git connected, each push to `main` updates the site. The repository can be public or private.
+
+---
+
+## 🏗️ Project Structure
+
+```text
+pasko-jukebox/
+├── .github/
+│   └── readme/
+│       ├── banner.webp
+│       └── banner-full.webp
+├── index.html        ← the whole app
+├── cover.webp        ← the Christmas night artwork
+└── README.md
+```
+
+---
+
+## 🛠️ Technology
+
+| Layer | Technology |
+|---|---|
+| Interface | HTML, CSS, plain JavaScript |
+| Music and video | [YouTube IFrame Player API](https://developers.google.com/youtube/iframe_api_reference) |
+| Artwork | Drawn in code, saved as WebP |
+| Hosting | Cloudflare Pages |
+| Version control | Git and GitHub |
 
 ---
 
 ## 🔬 Under the Hood
 
-The code lives in `index.html`: HTML, CSS and plain JavaScript.
-
 | Piece | Job |
 |---|---|
-| `songs` | The list: YouTube video ID, title, artist |
+| `songs` | The list: YouTube video ID, title, artist, and `"slow"` for gentle ones |
 | `order` | The play order, as positions in `songs` |
 | `pos` | Where you are in `order` |
 | `go(p)` | Loads the song at `p`, wrapping around both ends |
 | `onStateChange` | Calls `go(pos + 1)` when a video ends |
 | `onError` | Skips a broken video, and stops after too many in a row |
 
-**The key idea:** Shuffle rearranges `order`, not `songs`. The list on screen stays put while the play order changes. It uses a Fisher-Yates shuffle, which gives every order an equal chance.
+**The key idea:** Shuffle rearranges `order`, not `songs`. The list on screen stays put while the play order changes. It runs a Fisher-Yates shuffle on each group, then deals four upbeat songs for every slower one.
 
-The player itself is the [YouTube IFrame Player API](https://developers.google.com/youtube/iframe_api_reference).
-
----
-
-## 🎨 Make It Yours
+### Add your own song
 
 Add a line to `songs` in `index.html`:
 
 ```js
-["VIDEO_ID", "Song title", "Artist"],            // add "slow" as a 4th item for a slow song
+["VIDEO_ID", "Song title", "Artist"],
+["VIDEO_ID", "Song title", "Artist", "slow"],
 ```
 
-The video ID is the part after `v=` in a YouTube link.
+The video ID is the part after `v=` in a YouTube link. The page plays the list in the order written, so put slower songs in every fifth place.
+
+---
+
+## 🎨 Design Philosophy
+
+**Masaya, but not maingay.**
+
+- **Pasko as we know it:** warm nights, parols and palm trees instead of snowmen.
+- **Christ at the center:** the belen sits in the middle of the picture, quietly.
+- **One tap is enough:** the songs take care of themselves.
+- **Easy to read:** deep maroon, gold and green, with big titles.
+
+*Simple to use. Easy to understand, deep enough to master.*
 
 ---
 
 ## 🔒 Privacy and Limitations
 
-- The page itself asks for no sign-in and saves nothing. The embedded YouTube player follows YouTube's own privacy terms and may show ads.
+- The page asks for no sign-in and saves nothing. The embedded YouTube player follows YouTube's own privacy terms and may show ads.
 - An internet connection is required.
 - Videos can be removed or blocked by their owners or by region.
 - Phones may pause playback when the screen locks or you switch apps.
@@ -196,7 +278,10 @@ Songs and videos belong to their artists, composers and publishers. This page on
 
 ## 🚩 Checkpoints
 
-Each link opens the project as it was at that version.
+<details>
+<summary><b>Open the project as it was at an earlier version</b></summary>
+
+<br>
 
 | Version | What changed | Files |
 |---|---|---|
@@ -223,7 +308,15 @@ Each link opens the project as it was at that version.
 | v5.0.0 | New cover art: parol over the belen at dusk | [8a93742](https://github.com/romellbermundo/pasko-jukebox/tree/8a93742) |
 | v5.1.0 | Add more flair to the cover art | [317f505](https://github.com/romellbermundo/pasko-jukebox/tree/317f505) |
 
+</details>
+
+---
+
 ## 🏷️ Version History
+
+### v5.2.0 — A new README
+
+- Rebuilt the README to match the current jukebox.
 
 ### v5.1.0 — More flair
 
@@ -240,6 +333,11 @@ Each link opens the project as it was at that version.
 ### v4.1.0 — Fresh lyrics
 
 - Swapped out five songs built on the "Paskong Pilipino" theme. Still 45, with every 5th one slower.
+
+<details>
+<summary><b>Earlier versions</b></summary>
+
+<br>
 
 ### v4.0.0 — Three times the Pasko
 
@@ -314,3 +412,11 @@ Each link opens the project as it was at that version.
 ### v1.0.0 — Pasko na!
 
 - First jukebox: nine songs, autoplay next, Back, Next and Shuffle.
+
+</details>
+
+<div align="center">
+
+**Maligayang Pasko! 🎄**
+
+</div>
